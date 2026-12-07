@@ -1,7 +1,7 @@
 import SwiftUI
 
 /// 台所の壁：クリームのタイルと目地（Canvas で 1 枚に描く。押せる範囲を持たない）
-struct TileWall: View {
+struct TileWall: View, Equatable {
     var body: some View {
         Canvas { ctx, size in
             ctx.fill(Path(CGRect(origin: .zero, size: size)), with: .color(Theme.wall))
@@ -28,7 +28,7 @@ func stableSeed(_ s: String) -> UInt64 {
 // MARK: - 瓶
 
 /// 棚の 1 つの瓶。入れ物の形は調味料ごと（瓶・びん・缶・袋・生のもの）
-struct JarView: View {
+struct JarView: View, Equatable {
     let seasoning: Seasoning
     var state: JarState = .unknown
     var selected = false
@@ -229,9 +229,11 @@ struct SaucerView: View {
 // MARK: - 料理の絵
 
 /// 料理の絵（写真は使わない）。湯気は 1 秒 10 回まで描き直し、止めている間は描かない
-struct DishArt: View {
+struct DishArt: View, Equatable {
     let dish: Dish
     var steaming = true
+
+    static func == (a: DishArt, b: DishArt) -> Bool { a.dish.id == b.dish.id && a.steaming == b.steaming }
 
     var body: some View {
         if steaming {

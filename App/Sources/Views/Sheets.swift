@@ -120,7 +120,7 @@ struct ResultSheet: View {
                 .padding(.horizontal, 18)
                 .padding(.vertical, 10)
             }
-            .background(TileWall().ignoresSafeArea())
+            .background(TileWall().equatable().ignoresSafeArea())
         }
     }
 
@@ -189,7 +189,7 @@ struct ArchiveSheet: View {
                 .padding(.bottom, 20)
             }
         }
-        .background(TileWall().ignoresSafeArea())
+        .background(TileWall().equatable().ignoresSafeArea())
     }
 
     private func filter(_ r: Region?, _ title: String) -> some View {
@@ -214,7 +214,7 @@ struct ArchiveSheet: View {
     private func card(_ dish: Dish, sub: String, locked: Bool, action: @escaping () -> Void) -> some View {
         Button(action: action) {
             VStack(spacing: 3) {
-                DishArt(dish: dish, steaming: false).frame(height: 58)
+                DishArt(dish: dish, steaming: false).equatable().frame(height: 58)
                 Text(dish.name).font(Theme.body(12, .heavy)).foregroundStyle(Theme.ink).lineLimit(1).minimumScaleFactor(0.6)
                 HStack(spacing: 3) {
                     if locked { Image(systemName: "lock.fill").font(.system(size: 10, weight: .bold)) }
@@ -293,7 +293,7 @@ struct StatsSheet: View {
                 .padding(.bottom, 20)
             }
         }
-        .background(TileWall().ignoresSafeArea())
+        .background(TileWall().equatable().ignoresSafeArea())
     }
 
     private func big(_ v: String, _ l: String) -> some View {
@@ -415,7 +415,7 @@ struct SettingsSheet: View {
                 .tint(Theme.terracotta)
             }
         }
-        .background(TileWall().ignoresSafeArea())
+        .background(TileWall().equatable().ignoresSafeArea())
     }
 
     private func group<C: View>(@ViewBuilder _ c: () -> C) -> some View {
@@ -454,7 +454,7 @@ struct PaywallSheet: View {
                     HStack(spacing: -18) {
                         ForEach(["hotpot", "tomkha", "vindaloo"], id: \.self) { id in
                             if let d = Kitchen.dish(id) {
-                                DishArt(dish: d, steaming: false).frame(width: 120, height: 88)
+                                DishArt(dish: d, steaming: false).equatable().frame(width: 120, height: 88)
                             }
                         }
                     }
@@ -514,7 +514,7 @@ struct PaywallSheet: View {
             .padding(.horizontal, 18)
             .padding(.vertical, 8)
         }
-        .background(TileWall().ignoresSafeArea())
+        .background(TileWall().equatable().ignoresSafeArea())
     }
 
     private func feature(_ icon: String, _ t: String) -> some View {
@@ -557,7 +557,7 @@ struct HowToSheet: View {
                 .padding(.bottom, 20)
             }
         }
-        .background(TileWall().ignoresSafeArea())
+        .background(TileWall().equatable().ignoresSafeArea())
     }
 
     private func item(_ n: String, _ t: String) -> some View {

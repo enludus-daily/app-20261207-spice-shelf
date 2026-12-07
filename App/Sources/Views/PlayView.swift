@@ -307,6 +307,7 @@ struct ShelfView: View {
                                 model.tapJar(s.id)
                             } label: {
                                 JarView(seasoning: s, state: states[s.id] ?? .unknown, selected: round.contains(s.id))
+                                    .equatable()
                                     .frame(maxWidth: .infinity)
                                     .frame(height: jarHeight)
                                     .contentShape(Rectangle())

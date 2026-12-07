@@ -20,7 +20,7 @@ struct RootView: View {
     var body: some View {
         @Bindable var model = model
         ZStack {
-            TileWall().ignoresSafeArea()
+            TileWall().equatable().ignoresSafeArea()
             if !model.onboarded {
                 OnboardingView().transition(.opacity)
             } else if model.screen == .play {
@@ -90,7 +90,7 @@ struct WideOverride: ViewModifier {
                     .frame(width: target, height: geo.size.height / scale)
                     .scaleEffect(scale, anchor: .topLeading)
             }
-            .background(TileWall().ignoresSafeArea())
+            .background(TileWall().equatable().ignoresSafeArea())
         } else {
             content
         }

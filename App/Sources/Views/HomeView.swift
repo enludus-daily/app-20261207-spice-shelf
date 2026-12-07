@@ -216,7 +216,7 @@ struct PastCard: View {
             model.startPast(day)
         } label: {
             VStack(spacing: 3) {
-                DishArt(dish: dish, steaming: false)
+                DishArt(dish: dish, steaming: false).equatable()
                     .frame(width: 92, height: 62)
                 Text(dish.name)
                     .font(Theme.body(12, .heavy))
