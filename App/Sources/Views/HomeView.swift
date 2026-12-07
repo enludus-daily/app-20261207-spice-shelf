@@ -37,7 +37,7 @@ struct HomeView: View {
             }
         }
         .safeAreaInset(edge: .bottom, spacing: 0) { HomeBar() }
-        .overlay(alignment: .top) { BannerView().padding(.top, 8) }
+        .overlay(alignment: .bottom) { BannerView().padding(.bottom, 10) }
     }
 
     private var header: some View {

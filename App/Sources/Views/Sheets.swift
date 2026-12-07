@@ -313,7 +313,7 @@ struct StatsSheet: View {
                 .font(Theme.body(15, .heavy)).foregroundStyle(Theme.ink)
             LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 4), count: 7), spacing: 6) {
                 ForEach(Kitchen.seasonings) { s in
-                    JarView(seasoning: s, state: save.found[s.id] != nil ? .hit : .miss)
+                    JarView(seasoning: s, state: save.found[s.id] != nil ? .hit : .miss, badge: save.found[s.id] != nil)
                         .frame(height: 44)
                 }
             }

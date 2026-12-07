@@ -16,17 +16,18 @@ struct PlayView: View {
             }
             .safeAreaInset(edge: .bottom, spacing: 0) { BottomBar(round: round) }
             .safeAreaInset(edge: .top, spacing: 0) { TopBar(round: round, withDish: sizeClass != .regular) }
-            .overlay(alignment: .top) { BannerView().padding(.top, 52) }
+            .overlay(alignment: .bottom) { BannerView().padding(.bottom, 10) }
         }
     }
 
     /// 縦長（普通の iPhone・Duo の外側）。料理は上の帯に入れ、残りを味見の行と棚で分ける
     private func compact(_ round: Round, size: CGSize) -> some View {
         let rows = CGFloat(round.dish.maxTries)
-        let rowH: CGFloat = size.height < 600 ? 28 : 32
+        // 低い画面（Duo の外側など）では味見の行を詰め、棚が全部見えるようにする
+        let rowH: CGFloat = size.height < 560 ? 24 : (size.height < 640 ? 28 : 32)
         let fixed = rows * rowH + 14
-        // 棚の 1 段＝瓶＋板 13＋すき間 3
-        let jar = min(60, max(42, (size.height - fixed - 7 * 16 - 10) / 7))
+        // 棚の 1 段＝瓶＋板 13＋すき間 3。普通の iPhone では 44pt 以上
+        let jar = min(60, max(size.height < 640 ? 32 : 44, (size.height - fixed - 7 * 16 - 10) / 7))
         let fits = fixed + 7 * (jar + 16) + 10 <= size.height + 1
         let content = VStack(spacing: 8) {
             GuessGrid(round: round, rowHeight: rowH - 4)

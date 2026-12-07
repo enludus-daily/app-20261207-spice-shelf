@@ -33,6 +33,8 @@ struct JarView: View {
     var state: JarState = .unknown
     var selected = false
     var glowing = false
+    /// 判定の印（✓・⇆・✕）を出すか。記録の「見つけた瓶」では、まだの瓶を ✕ にしない
+    var badge = true
 
     var body: some View {
         GeometryReader { geo in
@@ -54,7 +56,9 @@ struct JarView: View {
                     .background(RoundedRectangle(cornerRadius: 3).fill(Theme.cream))
                     .overlay(RoundedRectangle(cornerRadius: 3).stroke(Theme.grout, lineWidth: 0.8))
                     .position(x: size.width / 2, y: size.height * 0.66)
-                if state == .hit || state == .near {
+                if !badge {
+                    EmptyView()
+                } else if state == .hit || state == .near {
                     Circle()
                         .fill(state == .hit ? Theme.hit : Theme.near)
                         .overlay(Image(systemName: state == .hit ? "checkmark" : "arrow.left.arrow.right")

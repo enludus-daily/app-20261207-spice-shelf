@@ -53,6 +53,8 @@ final class AppModel {
     /// 撮影の静止画・UI テスト（湯気などの動きを止める）
     var still = false
     var reduceMotion = false
+    /// 撮影の静止画では一言を消さない（UI テストでは消す。残ると上のボタンを覆う）
+    var freezeBanner = false
     var banner: String?
     @ObservationIgnored private var bannerTask: Task<Void, Never>?
 
@@ -156,6 +158,7 @@ final class AppModel {
 
     func quit() {
         revealTask?.cancel()
+        banner = nil
         revealRow = nil
         screen = .home
         Sound.play(.tap, on: soundOn)
@@ -297,7 +300,7 @@ final class AppModel {
     func flash(_ text: String, seconds: Double = 2.2) {
         bannerTask?.cancel()
         banner = text
-        guard !still else { return }
+        guard !freezeBanner else { return }
         bannerTask = Task { [weak self] in
             try? await Task.sleep(for: .milliseconds(Int(seconds * 1000)))
             if !Task.isCancelled { self?.banner = nil }

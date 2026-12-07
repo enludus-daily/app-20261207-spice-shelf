@@ -135,6 +135,7 @@ enum Launch {
         guard isDemo || scene != nil else { return AppModel() }
         let model = AppModel(persists: false, now: stageDate())
         model.still = scene != nil
+        model.freezeBanner = scene != nil
         model.soundOn = isDemo
         let name = scene ?? ""
         model.onboarded = !name.hasPrefix("onboarding")
