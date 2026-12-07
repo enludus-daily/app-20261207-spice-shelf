@@ -76,7 +76,7 @@ struct TopBar: View {
             }
             .buttonStyle(ChipButtonStyle())
             .accessibilityLabel(tr("台所へ戻る", "Back to the kitchen"))
-            .accessibilityIdentifier("main.quit")
+            .mainID("main.quit")
             if withDish {
                 DishArt(dish: round.dish, steaming: !model.still && model.activeSheet == nil && !model.reduceMotion)
                     .frame(width: 74, height: 58)
@@ -386,7 +386,7 @@ struct BottomBar: View {
                 }
                 .buttonStyle(WoodButtonStyle(wood: model.shelfWood))
                 .frame(maxWidth: .infinity)
-                .accessibilityIdentifier("main.erase")
+                .mainID("main.erase")
                 Button {
                     model.taste()
                 } label: {
@@ -395,7 +395,7 @@ struct BottomBar: View {
                 .buttonStyle(BakedButtonStyle(fill: round.isFull ? Theme.terracotta : Theme.terracotta.opacity(0.75)))
                 .frame(maxWidth: .infinity)
                 .layoutPriority(0)
-                .accessibilityIdentifier("main.taste")
+                .mainID("main.taste")
             } else {
                 Button {
                     model.quit()
@@ -404,7 +404,7 @@ struct BottomBar: View {
                 }
                 .buttonStyle(WoodButtonStyle(wood: model.shelfWood))
                 .frame(maxWidth: .infinity)
-                .accessibilityIdentifier("main.home")
+                .mainID("main.home")
                 Button {
                     model.showResult(after: 0)
                 } label: {
@@ -412,7 +412,7 @@ struct BottomBar: View {
                 }
                 .buttonStyle(BakedButtonStyle())
                 .frame(maxWidth: .infinity)
-                .accessibilityIdentifier("main.result")
+                .mainID("main.result")
             }
         }
         .padding(.horizontal, 14)

@@ -121,3 +121,17 @@ struct ChipButtonStyle: ButtonStyle {
             .animation(.spring(response: 0.2, dampingFraction: 0.6), value: configuration.isPressed)
     }
 }
+
+/// 主なボタンの印（UI テストが画面の中にあり押せるかを確かめる）。
+/// シートが出ている間は、下に残る画面のボタンから印を外す（シートに覆われたボタンを「押せない」と拾わないように）
+struct MainID: ViewModifier {
+    @Environment(AppModel.self) private var model
+    let id: String
+    func body(content: Content) -> some View {
+        content.accessibilityIdentifier(model.activeSheet == nil ? id : "")
+    }
+}
+
+extension View {
+    func mainID(_ id: String) -> some View { modifier(MainID(id: id)) }
+}

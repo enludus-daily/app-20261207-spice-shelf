@@ -297,7 +297,7 @@ struct HomeBar: View {
             }
             .buttonStyle(BakedButtonStyle())
             .frame(maxWidth: .infinity)
-            .accessibilityIdentifier("main.today")
+            .mainID("main.today")
         }
         .padding(.horizontal, 16)
         .padding(.top, 8)
@@ -312,6 +312,6 @@ struct HomeBar: View {
         }
         .buttonStyle(ChipButtonStyle())
         .accessibilityLabel(label)
-        .accessibilityIdentifier(id)
+        .mainID(id)
     }
 }
