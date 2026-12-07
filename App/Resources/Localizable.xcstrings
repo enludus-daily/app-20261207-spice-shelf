@@ -485,13 +485,13 @@
         }
       }
     },
-    "今日の一皿・きのうまでの 7 皿・記録・共有は、ずっと無料。買い切りで、続けて払うものはありません。": {
+    "今日の一皿・きのうまでの 7 皿・記録・共有は、ずっと無料。むずかしい皿の「麻辣火鍋」は買う前に試せる。買い切りで、続けて払うものはありません。": {
       "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Today's dish, the last 7 dishes, stats and sharing stay free. One-time purchase, no subscription."
+            "value": "Today's dish, the last 7 dishes, stats and sharing stay free. Try the hard dish Mala Hot Pot before you buy. One-time purchase, no subscription."
           }
         }
       }
@@ -943,6 +943,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gray: not in the dish"
+          }
+        }
+      }
+    },
+    "無料で試せる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Free to try"
           }
         }
       }

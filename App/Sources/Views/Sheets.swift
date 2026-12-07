@@ -174,7 +174,7 @@ struct ArchiveSheet: View {
                     section(tr("むずかしい皿（7 つ・7 回まで）", "Hard dishes (7 seasonings, 7 tastes)"))
                     LazyVGrid(columns: [GridItem(.adaptive(minimum: 104), spacing: 10)], spacing: 10) {
                         ForEach(Kitchen.hardDishes.filter { region == nil || $0.region == region }) { dish in
-                            card(dish, sub: model.practiceStatus(dish).map(statusText) ?? dish.region.name, locked: !model.isPro) { model.startHard(dish) }
+                            card(dish, sub: model.practiceStatus(dish).map(statusText) ?? (dish.id == AppModel.trialHardID && !model.isPro ? tr("無料で試せる", "Free to try") : dish.region.name), locked: !model.canPlayHard(dish)) { model.startHard(dish) }
                         }
                     }
                     section(trf("過去の皿（%d）", "Past dishes (%d)", model.pastDays.count))
@@ -472,7 +472,7 @@ struct PaywallSheet: View {
                     .padding(14)
                     .background(RoundedRectangle(cornerRadius: Theme.radiusM).fill(Theme.cream))
                     .overlay(RoundedRectangle(cornerRadius: Theme.radiusM).stroke(Theme.grout, lineWidth: 1.5))
-                    Text(tr("今日の一皿・きのうまでの 7 皿・記録・共有は、ずっと無料。買い切りで、続けて払うものはありません。", "Today's dish, the last 7 dishes, stats and sharing stay free. One-time purchase, no subscription."))
+                    Text(tr("今日の一皿・きのうまでの 7 皿・記録・共有は、ずっと無料。むずかしい皿の「麻辣火鍋」は買う前に試せる。買い切りで、続けて払うものはありません。", "Today's dish, the last 7 dishes, stats and sharing stay free. Try the hard dish Mala Hot Pot before you buy. One-time purchase, no subscription."))
                         .font(Theme.body(13, .semibold))
                         .foregroundStyle(Theme.inkSoft)
                         .multilineTextAlignment(.center)

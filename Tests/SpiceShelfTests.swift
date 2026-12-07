@@ -271,3 +271,17 @@ struct TensionTests {
         #expect(Double(wins) / Double(games) < 0.01)
     }
 }
+
+@MainActor
+struct AccessTests {
+    @Test func freePlayersGetTodayTheLastSevenAndOneHardDishToTry() {
+        let model = AppModel(persists: false, now: Calendar.current.date(from: DateComponents(year: 2026, month: 12, day: 7, hour: 12))!)
+        #expect(model.canPlay(day: model.today))
+        #expect(model.canPlay(day: "2026-11-30"))
+        #expect(!model.canPlay(day: "2026-11-29"))
+        #expect(model.canPlayHard(Kitchen.hardDishes[0]))
+        #expect(!model.canPlayHard(Kitchen.hardDishes[1]))
+        model.forcePro = true
+        #expect(model.canPlay(day: "2026-11-01") && model.canPlayHard(Kitchen.hardDishes[9]))
+    }
+}

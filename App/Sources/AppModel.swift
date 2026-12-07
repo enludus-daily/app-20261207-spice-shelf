@@ -137,8 +137,12 @@ final class AppModel {
         open(DailyDish.dish(for: day), day: day)
     }
 
+    /// むずかしい皿の 1 つ目は、Pro を買う前に試せる
+    static var trialHardID: String { Kitchen.hardDishes.first?.id ?? "" }
+    func canPlayHard(_ dish: Dish) -> Bool { isPro || dish.id == Self.trialHardID }
+
     func startHard(_ dish: Dish) {
-        guard isPro else { switchSheet(to: .paywall); return }
+        guard canPlayHard(dish) else { switchSheet(to: .paywall); return }
         activeSheet = nil
         open(dish, day: nil)
     }
