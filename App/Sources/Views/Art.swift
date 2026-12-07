@@ -83,6 +83,9 @@ struct JarView: View, Equatable {
             }
             .frame(width: size.width, height: size.height)
         }
+        // 1 つの瓶は 1 つの読み上げの要素にする（中の札・印を数えない。UI テストの問い合わせを軽くする）
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(seasoning.name)
         .offset(y: selected ? -7 : 0)
         .scaleEffect(selected ? 1.07 : 1, anchor: .bottom)
         .shadow(color: Theme.ink.opacity(selected ? 0.28 : 0), radius: 5, y: 4)
@@ -220,6 +223,8 @@ struct SaucerView: View {
                     .offset(x: 4, y: -4)
             }
         }
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(seasoning?.name ?? "")
         // 同じ系統なら、ふちが系統の色で光る
         .overlay {
             if revealed, let tile, tile.sameFamily, tile.mark != .hit, let f = Kitchen.family(of: tile.seasoning) {
