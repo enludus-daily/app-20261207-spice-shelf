@@ -36,8 +36,8 @@ struct HomeView: View {
                 .padding(.bottom, 16)
             }
         }
-        .safeAreaInset(edge: .bottom, spacing: 0) { HomeBar() }
         .overlay(alignment: .bottom) { BannerView().padding(.bottom, 10) }
+        .safeAreaInset(edge: .bottom, spacing: 0) { HomeBar() }
     }
 
     private var header: some View {
@@ -51,21 +51,7 @@ struct HomeView: View {
                     .foregroundStyle(Theme.inkSoft)
             }
             Spacer()
-            HStack(spacing: 6) {
-                chip("square.grid.2x2.fill", tr("皿の一覧", "All dishes"), id: "main.archive") { model.activeSheet = .archive }
-                chip("chart.bar.fill", tr("記録", "Stats"), id: "main.stats") { model.activeSheet = .stats }
-                chip("gearshape.fill", tr("設定", "Settings"), id: "main.settings") { model.activeSheet = .settings }
-            }
         }
-    }
-
-    private func chip(_ icon: String, _ label: String, id: String, action: @escaping () -> Void) -> some View {
-        Button(action: action) {
-            Image(systemName: icon).font(.system(size: 16, weight: .bold))
-        }
-        .buttonStyle(ChipButtonStyle())
-        .accessibilityLabel(label)
-        .accessibilityIdentifier(id)
     }
 }
 
@@ -297,18 +283,35 @@ struct HomeBar: View {
     @Environment(AppModel.self) private var model
     var body: some View {
         let rec = model.todayRecord
-        Button {
-            model.startToday()
-        } label: {
-            Label(rec?.status ?? .playing != .playing ? tr("今日の皿をふり返る", "Review today's dish") : (rec?.guesses.isEmpty ?? true ? tr("味見をはじめる", "Start tasting") : tr("続きから味見する", "Keep tasting")),
-                  systemImage: "fork.knife")
+        HStack(spacing: 6) {
+            chip("square.grid.2x2.fill", tr("皿の一覧", "All dishes"), id: "main.archive") { model.activeSheet = .archive }
+            chip("chart.bar.fill", tr("記録", "Stats"), id: "main.stats") { model.activeSheet = .stats }
+            chip("gearshape.fill", tr("設定", "Settings"), id: "main.settings") { model.activeSheet = .settings }
+            Button {
+                model.startToday()
+            } label: {
+                Label(rec?.status ?? .playing != .playing ? tr("今日の皿をふり返る", "Review today's dish") : (rec?.guesses.isEmpty ?? true ? tr("味見をはじめる", "Start tasting") : tr("続きから味見する", "Keep tasting")),
+                      systemImage: "fork.knife")
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
+            }
+            .buttonStyle(BakedButtonStyle())
+            .frame(maxWidth: .infinity)
+            .accessibilityIdentifier("main.today")
         }
-        .buttonStyle(BakedButtonStyle())
-        .accessibilityIdentifier("main.today")
         .padding(.horizontal, 16)
         .padding(.top, 8)
         .padding(.bottom, 6)
         .background(Theme.wallDeep.ignoresSafeArea(edges: .bottom))
         .overlay(alignment: .top) { Rectangle().fill(Theme.grout).frame(height: 1) }
+    }
+
+    private func chip(_ icon: String, _ label: String, id: String, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Image(systemName: icon).font(.system(size: 16, weight: .bold))
+        }
+        .buttonStyle(ChipButtonStyle())
+        .accessibilityLabel(label)
+        .accessibilityIdentifier(id)
     }
 }

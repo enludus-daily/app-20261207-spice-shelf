@@ -14,9 +14,9 @@ struct PlayView: View {
                     compact(round, size: geo.size)
                 }
             }
+            .overlay(alignment: .bottom) { BannerView().padding(.bottom, 10) }
             .safeAreaInset(edge: .bottom, spacing: 0) { BottomBar(round: round) }
             .safeAreaInset(edge: .top, spacing: 0) { TopBar(round: round, withDish: sizeClass != .regular) }
-            .overlay(alignment: .bottom) { BannerView().padding(.bottom, 10) }
         }
     }
 
