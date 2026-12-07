@@ -139,7 +139,7 @@ struct ResultSheet: View {
                     Spacer()
                     Text(s.family.name)
                         .font(Theme.body(12, .heavy))
-                        .foregroundStyle(.white)
+                        .foregroundStyle(Color.luminance(s.family.tint) > 0.6 ? Theme.ink : .white)
                         .padding(.horizontal, 8)
                         .padding(.vertical, 3)
                         .background(Capsule().fill(Color(hex: s.family.tint)))
@@ -286,7 +286,7 @@ struct StatsSheet: View {
                     }
                     .padding(14)
                     .background(RoundedRectangle(cornerRadius: Theme.radiusM).fill(Theme.cream))
-                    jarShelf(save)
+                    JarsFoundPanel(save: save)
                     familyStats(save)
                 }
                 .padding(.horizontal, 18)
@@ -303,22 +303,6 @@ struct StatsSheet: View {
         }
         .frame(maxWidth: .infinity)
         .padding(.vertical, 10)
-        .background(RoundedRectangle(cornerRadius: Theme.radiusM).fill(Theme.cream))
-    }
-
-    /// 見つけた瓶（49 のうち、答えで見つけたもの）
-    private func jarShelf(_ save: SaveData) -> some View {
-        VStack(alignment: .leading, spacing: 8) {
-            Text(trf("見つけた瓶 %d / %d", "Jars found %d / %d", save.jarsFound, Kitchen.seasonings.count))
-                .font(Theme.body(15, .heavy)).foregroundStyle(Theme.ink)
-            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 4), count: 7), spacing: 6) {
-                ForEach(Kitchen.seasonings) { s in
-                    JarView(seasoning: s, state: save.found[s.id] != nil ? .hit : .miss, badge: save.found[s.id] != nil)
-                        .frame(height: 44)
-                }
-            }
-        }
-        .padding(14)
         .background(RoundedRectangle(cornerRadius: Theme.radiusM).fill(Theme.cream))
     }
 
@@ -584,6 +568,27 @@ struct HowToSheet: View {
         }
         .padding(12)
         .frame(maxWidth: .infinity, alignment: .leading)
+        .background(RoundedRectangle(cornerRadius: Theme.radiusM).fill(Theme.cream))
+    }
+}
+
+/// 見つけた瓶（49 のうち、答えで見つけたもの）
+struct JarsFoundPanel: View {
+    let save: SaveData
+    var jarHeight: CGFloat = 44
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text(trf("見つけた瓶 %d / %d", "Jars found %d / %d", save.jarsFound, Kitchen.seasonings.count))
+                .font(Theme.body(15, .heavy)).foregroundStyle(Theme.ink)
+            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 4), count: 7), spacing: 6) {
+                ForEach(Kitchen.seasonings) { s in
+                    JarView(seasoning: s, state: save.found[s.id] != nil ? .hit : .miss, badge: save.found[s.id] != nil)
+                        .frame(height: jarHeight)
+                }
+            }
+        }
+        .padding(14)
         .background(RoundedRectangle(cornerRadius: Theme.radiusM).fill(Theme.cream))
     }
 }

@@ -47,14 +47,17 @@ struct PlayView: View {
 
     /// 広い画面（Duo の内側）：左に料理と味見の行、右に調味料の棚
     private func wide(_ round: Round, size: CGSize) -> some View {
-        HStack(alignment: .top, spacing: 22) {
+        // 高さいっぱいに：左は料理と味見の行、右は棚
+        let rowH = min(60, max(40, (size.height - 230) / CGFloat(round.dish.maxTries) - 6))
+        let jar = min(96, max(44, (size.height - 7 * 16 - 24) / 7))
+        return HStack(alignment: .top, spacing: 22) {
             VStack(spacing: 14) {
                 DishStrip(round: round, height: 150)
-                GuessGrid(round: round, rowHeight: 40)
+                GuessGrid(round: round, rowHeight: rowH)
             }
-            .frame(maxWidth: 380)
-            ShelfView(round: round, jarHeight: min(64, max(44, (size.height - 7 * 14 - 20) / 7)))
-                .frame(maxWidth: 470)
+            .frame(maxWidth: 400)
+            ShelfView(round: round, jarHeight: jar)
+                .frame(maxWidth: 480)
         }
         .padding(.horizontal, 24)
         .padding(.top, 8)

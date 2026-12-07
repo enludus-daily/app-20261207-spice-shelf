@@ -11,13 +11,14 @@ struct HomeView: View {
                 HStack(alignment: .top, spacing: 24) {
                     VStack(spacing: 14) {
                         header
-                        TodayCard()
+                        TodayCard(artHeight: 280)
                     }
                     .frame(maxWidth: 420)
                     VStack(spacing: 14) {
                         StatsRow()
                         PastStrip()
                         ProTeaser()
+                        JarsFoundPanel(save: model.save, jarHeight: 52)
                     }
                     .frame(maxWidth: 420)
                 }
@@ -58,6 +59,7 @@ struct HomeView: View {
 /// 今日の一皿（湯気の立つ絵と、状態）
 struct TodayCard: View {
     @Environment(AppModel.self) private var model
+    var artHeight: CGFloat = 150
 
     var body: some View {
         let dish = model.todayDish
@@ -76,7 +78,7 @@ struct TodayCard: View {
                     .foregroundStyle(Theme.inkSoft)
             }
             DishArt(dish: dish, steaming: !model.still && model.activeSheet == nil && !model.reduceMotion)
-                .frame(height: 150)
+                .frame(height: artHeight)
             Text(dish.name)
                 .font(Theme.dishTitle(28))
                 .foregroundStyle(Theme.ink)

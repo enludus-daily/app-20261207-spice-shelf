@@ -207,7 +207,7 @@ enum Launch {
             model.forcePro = true
             if let d = Kitchen.dish("hotpot") {
                 model.open(d, day: nil)
-                replay(model, partial(d, count: 3, seed: 2), fill: 2)
+                replay(model, partial(d, count: 2, seed: 2), fill: 2)
             }
         case "homedone", "widehome":
             var s = model.save
