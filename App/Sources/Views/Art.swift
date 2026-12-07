@@ -233,7 +233,7 @@ struct DishArt: View, Equatable {
     let dish: Dish
     var steaming = true
 
-    static func == (a: DishArt, b: DishArt) -> Bool { a.dish.id == b.dish.id && a.steaming == b.steaming }
+    nonisolated static func == (a: DishArt, b: DishArt) -> Bool { a.dish.id == b.dish.id && a.steaming == b.steaming }
 
     var body: some View {
         if steaming {
