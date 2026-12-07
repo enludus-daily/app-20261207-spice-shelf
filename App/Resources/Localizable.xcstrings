@@ -1,42 +1,1300 @@
 {
   "sourceLanguage": "ja",
   "strings": {
-    "はじめる": {
+    "%@ で Pro にする（買い切り）": {
+      "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "Get Pro for %@ (one-time)"
           }
         }
       }
     },
-    "リセット": {
+    "%@ の一皿": {
+      "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset"
+            "value": "Dish of %@"
           }
         }
       }
     },
-    "1 たす": {
+    "%@ ・ %d つを量の多い順に": {
+      "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add 1"
+            "value": "%@ · %d, most used first"
           }
         }
       }
     },
-    "回数 %lld": {
+    "%@ ・ 調味料 %d つを量の多い順に": {
+      "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Count %lld"
+            "value": "%@ · %d seasonings, most first"
+          }
+        }
+      }
+    },
+    "%@：入っていて順も合う": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: in, right order"
+          }
+        }
+      }
+    },
+    "%@：入っていない": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: not in"
+          }
+        }
+      }
+    },
+    "%@：入っていない。この位置は同じ系統": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: not in; same family here"
+          }
+        }
+      }
+    },
+    "%@：入っているが順が違う": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: in, wrong order"
+          }
+        }
+      }
+    },
+    "%d 回で当てた": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solved in %d"
+          }
+        }
+      }
+    },
+    "%d 回目で当てた": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solved on taste %d"
+          }
+        }
+      }
+    },
+    "%d 番目の小皿（空き）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dish %d (empty)"
+          }
+        }
+      }
+    },
+    "3 回目までの味見で見つけた割合": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Found within your first 3 tastes"
+          }
+        }
+      }
+    },
+    "4 回外すと、いちばん多い調味料を教える。6 回のうちに当てよう。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Miss 4 times and you learn the most used one. Solve it within 6."
+          }
+        }
+      }
+    },
+    "Pro で系統ごとの得意・苦手を見る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See your family stats with Pro"
+          }
+        }
+      }
+    },
+    "Pro になりました。過去の皿とむずかしい皿をどうぞ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You're Pro. Enjoy every dish"
+          }
+        }
+      }
+    },
+    "Pro を使っています": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You have Pro"
+          }
+        }
+      }
+    },
+    "Pro を使っています。ありがとう！": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You have Pro. Thank you!"
+          }
+        }
+      }
+    },
+    "Pro を見る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See Pro"
+          }
+        }
+      }
+    },
+    "「味見する」で判定。緑＝入っていて順も合う、黄＝入っているが順が違う、灰＝入っていない。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taste to check. Green = in, right spot. Yellow = in, wrong spot. Gray = not in."
+          }
+        }
+      }
+    },
+    "いちばん多いのは %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Most used: %@"
+          }
+        }
+      }
+    },
+    "いちばん多いのは %@（決まり）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The biggest amount is %@ (fixed)"
+          }
+        }
+      }
+    },
+    "いまは購入できません。通信を確かめて、あとでもう一度": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchases aren't available right now. Check your connection and try later"
+          }
+        }
+      }
+    },
+    "かくし味": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Secret Spice"
+          }
+        }
+      }
+    },
+    "かくし味 %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Secret Spice %@"
+          }
+        }
+      }
+    },
+    "かくし味 Pro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Secret Spice Pro"
+          }
+        }
+      }
+    },
+    "かくし味・むずかしい皿": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Secret Spice · Hard"
+          }
+        }
+      }
+    },
+    "きのうまでの 7 皿（練習）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The last 7 dishes (practice)"
+          }
+        }
+      }
+    },
+    "くるみ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Walnut"
+          }
+        }
+      }
+    },
+    "この一皿の、かくし味は？": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What's in today's dish?"
+          }
+        }
+      }
+    },
+    "この段から %d つ（あと %d）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d from this shelf (%d left)"
+          }
+        }
+      }
+    },
+    "この段は 0": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "none here"
+          }
+        }
+      }
+    },
+    "すべて": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All"
+          }
+        }
+      }
+    },
+    "ぜんぶ見つけた": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "all found"
+          }
+        }
+      }
+    },
+    "できあがり！": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nailed it!"
+          }
+        }
+      }
+    },
+    "ふちが光る：その位置の答えと同じ系統（辛いものどうし など）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glowing rim: the answer here is the same family (both hot, etc.)"
+          }
+        }
+      }
+    },
+    "むずかしい皿": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hard dish"
+          }
+        }
+      }
+    },
+    "むずかしい皿 %d：調味料 7 つを 7 回で": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d hard dishes: 7 seasonings in 7 tastes"
+          }
+        }
+      }
+    },
+    "むずかしい皿（7 つ・7 回まで）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hard dishes (7 seasonings, 7 tastes)"
+          }
+        }
+      }
+    },
+    "もっと皿を：かくし味 Pro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More dishes: Secret Spice Pro"
+          }
+        }
+      }
+    },
+    "もっと皿を：過去の %d 皿とむずかしい皿 →": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More dishes: %d past + hard ones →"
+          }
+        }
+      }
+    },
+    "オーク": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oak"
+          }
+        }
+      }
+    },
+    "ヒント：いちばん多いのは「%@」": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hint: the biggest amount is %@"
+          }
+        }
+      }
+    },
+    "今日の一皿": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's dish"
+          }
+        }
+      }
+    },
+    "今日の一皿を味見する": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taste today's dish"
+          }
+        }
+      }
+    },
+    "今日の一皿・きのうまでの 7 皿・記録・共有は、ずっと無料。買い切りで、続けて払うものはありません。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's dish, the last 7 dishes, stats and sharing stay free. One-time purchase, no subscription."
+          }
+        }
+      }
+    },
+    "今日の皿をふり返る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review today's dish"
+          }
+        }
+      }
+    },
+    "今日はここまで": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Out of tastes"
+          }
+        }
+      }
+    },
+    "今日は外れ。答えは結果で": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Missed today. See the answer"
+          }
+        }
+      }
+    },
+    "何回目で当てたか": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tastes to solve"
+          }
+        }
+      }
+    },
+    "使った調味料 %d つを、量の多い順に当てる。6 回まで": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name its %d seasonings, most used first. 6 tastes"
+          }
+        }
+      }
+    },
+    "入っていて順も合う": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "in, right order"
+          }
+        }
+      }
+    },
+    "入っていない": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "not in"
+          }
+        }
+      }
+    },
+    "入っている": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "in the dish"
+          }
+        }
+      }
+    },
+    "台所へ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kitchen"
+          }
+        }
+      }
+    },
+    "台所へ戻る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to the kitchen"
+          }
+        }
+      }
+    },
+    "味見 %d / 6 回。続きから": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasted %d of 6. Pick up where you left off"
+          }
+        }
+      }
+    },
+    "味見する": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taste"
+          }
+        }
+      }
+    },
+    "味見するたびに小皿の色が変わる。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every taste colors the little dishes."
+          }
+        }
+      }
+    },
+    "味見をはじめる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start tasting"
+          }
+        }
+      }
+    },
+    "地方ごとの特集：13 の地方で絞って続けて遊ぶ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regional runs: filter by 13 regions and play on"
+          }
+        }
+      }
+    },
+    "外れ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Missed"
+          }
+        }
+      }
+    },
+    "小皿がいっぱい。外してから選ぶ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All dishes are full. Remove one first"
+          }
+        }
+      }
+    },
+    "小皿に置いた": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "on a dish"
+          }
+        }
+      }
+    },
+    "小皿を %d つ並べてから味見する": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fill all %d dishes, then taste"
+          }
+        }
+      }
+    },
+    "当てた": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solved"
+          }
+        }
+      }
+    },
+    "当てた割合": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Win %"
+          }
+        }
+      }
+    },
+    "当てた皿": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solved"
+          }
+        }
+      }
+    },
+    "復元できる購入はありませんでした": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No purchase to restore"
+          }
+        }
+      }
+    },
+    "承認を待っています": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for approval"
+          }
+        }
+      }
+    },
+    "振動": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haptics"
+          }
+        }
+      }
+    },
+    "最長": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Best"
+          }
+        }
+      }
+    },
+    "棚の木": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shelf wood"
+          }
+        }
+      }
+    },
+    "棚の木を 3 種類から": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3 shelf woods"
+          }
+        }
+      }
+    },
+    "棚の段が教えてくれる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The shelf gives hints"
+          }
+        }
+      }
+    },
+    "棚の瓶をタップして小皿に並べる。左から、量の多い順。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap jars to put them on the little dishes — left is the most used."
+          }
+        }
+      }
+    },
+    "次の皿まで %d:%02d:%02d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next dish in %d:%02d:%02d"
+          }
+        }
+      }
+    },
+    "次へ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        }
+      }
+    },
+    "残り %d 回": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d tastes left"
+          }
+        }
+      }
+    },
+    "段の板に「この段から いくつ」。4 回外すと、いちばん多い調味料を教える。6 回で当てたら、その料理の一言が読める。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each shelf says how many come from it. Miss 4 times and you learn the most-used one. Solve it in 6 to read the dish's story."
+          }
+        }
+      }
+    },
+    "毎日 0 時に新しい一皿。世界の 78 皿が日替わりで出る（全員同じ皿）。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A new dish every midnight, from 78 world dishes (the same for everyone)."
+          }
+        }
+      }
+    },
+    "毎日 1 皿、世界のどこかの料理が出る。使った調味料 5 つを、棚から選んで量の多い順に並べる。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every day, one dish from somewhere in the world. Pick its 5 seasonings from the shelf, most used first."
+          }
+        }
+      }
+    },
+    "毎日 1 皿、調味料を当てる台所": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One dish a day. Name its seasonings."
+          }
+        }
+      }
+    },
+    "毎日の 1 皿のあとも、台所は続く": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The kitchen stays open after today's dish"
+          }
+        }
+      }
+    },
+    "消す": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo"
+          }
+        }
+      }
+    },
+    "灰でもふちが光れば、その位置の答えは同じ系統。棚の板には「この段から いくつ」。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A glowing rim means the answer there is the same family. Each shelf shows how many come from it."
+          }
+        }
+      }
+    },
+    "灰：入っていない": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gray: not in the dish"
+          }
+        }
+      }
+    },
+    "白樺": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Birch"
+          }
+        }
+      }
+    },
+    "皿の一覧": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All dishes"
+          }
+        }
+      }
+    },
+    "答えはこれ。明日の皿で取り返そう": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Here's the answer. Get the next one tomorrow"
+          }
+        }
+      }
+    },
+    "系統の得意・苦手": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strong & weak families"
+          }
+        }
+      }
+    },
+    "系統の得意・苦手（塩・甘・酸・辛・香味・スパイス・うま味）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your strong & weak flavor families"
+          }
+        }
+      }
+    },
+    "結果は答えの見えない格子で送れる。きのうまでの 7 皿は無料で練習できる。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share a spoiler-free grid. The last 7 dishes are free to practice."
+          }
+        }
+      }
+    },
+    "結果を見る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See result"
+          }
+        }
+      }
+    },
+    "結果を送る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share"
+          }
+        }
+      }
+    },
+    "続きから味見する": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep tasting"
+          }
+        }
+      }
+    },
+    "続けた日": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Streak"
+          }
+        }
+      }
+    },
+    "続けた日 %d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Streak %d"
+          }
+        }
+      }
+    },
+    "緑：入っていて、量の順も合う": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Green: in the dish, right order"
+          }
+        }
+      }
+    },
+    "練習の皿": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Practice dish"
+          }
+        }
+      }
+    },
+    "色で近づく": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Follow the colors"
+          }
+        }
+      }
+    },
+    "見つけた瓶": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jars found"
+          }
+        }
+      }
+    },
+    "見つけた瓶 %d / %d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jars found %d / %d"
+          }
+        }
+      }
+    },
+    "記録": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stats"
+          }
+        }
+      }
+    },
+    "記録はこの端末の中だけに保存します。アカウント・広告・解析はありません。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your records stay on this device. No account, ads or analytics."
+          }
+        }
+      }
+    },
+    "設定": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "読みこみ中…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading…"
+          }
+        }
+      }
+    },
+    "購入できませんでした。もう一度お試しください": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase failed. Please try again"
+          }
+        }
+      }
+    },
+    "購入を復元": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore purchase"
+          }
+        }
+      }
+    },
+    "購入を復元しました": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase restored"
+          }
+        }
+      }
+    },
+    "途中": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In progress"
+          }
+        }
+      }
+    },
+    "遊び方": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to play"
+          }
+        }
+      }
+    },
+    "遊んだ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Played"
+          }
+        }
+      }
+    },
+    "過去の %d 皿・むずかしい皿 %d・系統の得意と苦手": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d past dishes, %d hard dishes, flavor-family stats"
+          }
+        }
+      }
+    },
+    "過去の皿すべて（いま %d 皿、毎日 1 皿ずつ増える）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every past dish (%d now, one more each day)"
+          }
+        }
+      }
+    },
+    "過去の皿（%d）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Past dishes (%d)"
+          }
+        }
+      }
+    },
+    "閉じる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "音": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound"
+          }
+        }
+      }
+    },
+    "黄：入っているが、順が違う": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yellow: in the dish, wrong order"
           }
         }
       }

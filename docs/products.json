@@ -3,15 +3,23 @@
   "products": [
     {
       "type": "NON_CONSUMABLE",
-      "productId": "com.enludus.daily.template.pro",
-      "referenceName": "Pro",
+      "productId": "com.enludus.daily.030.pro",
+      "referenceName": "Secret Spice Pro",
       "price": 480,
       "familySharable": true,
-      "reviewNote": "Pro を買うと、すべての〇〇と詳しい振り返りが使えます。課金の画面は設定 > Pro から開けます。",
+      "reviewNote": "Pro を買うと、過去の皿すべて（地方ごとの特集）・むずかしい皿 10（調味料 7 つ）・系統の得意と苦手・棚の木 3 種類が使えます。課金の画面は ホーム > 設定 > Pro を見る、皿の一覧の鍵のかかった皿、記録の「系統の得意・苦手」、または今日の皿を終えたあとの結果の画面から開けます。",
       "reviewScreenshot": "docs/iap/paywall.png",
       "localizations": [
-        {"locale": "ja", "name": "Pro", "description": "すべての〇〇と詳しい振り返り"},
-        {"locale": "en-US", "name": "Pro", "description": "All 〇〇 and detailed reviews"}
+        {
+          "locale": "ja",
+          "name": "かくし味 Pro",
+          "description": "過去の皿すべて・むずかしい皿・系統の記録"
+        },
+        {
+          "locale": "en-US",
+          "name": "Secret Spice Pro",
+          "description": "Every past dish, hard dishes, family stats"
+        }
       ]
     }
   ]

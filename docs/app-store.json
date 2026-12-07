@@ -1,21 +1,21 @@
 {
   "_doc": "App Store Connect に API で入れる情報（.github/workflows/asc.yml の metadata が読む）。文字数：name・subtitle 30、keywords 100（カンマ区切り）、promotionalText 170、description 4000。カテゴリの ID は EDUCATION・PRODUCTIVITY・UTILITIES・LIFESTYLE・HEALTH_AND_FITNESS など。審査への提出と App プライバシーの申告は本人が行う。",
   "locale": "ja",
-  "name": "",
-  "subtitle": "",
-  "primaryCategory": "",
+  "name": "かくし味：毎日の調味料当て",
+  "subtitle": "世界の一皿、使った5つを当てる",
+  "primaryCategory": "GAMES",
   "secondaryCategory": "",
-  "supportUrl": "https://github.com/enludus-daily/__REPO__/issues",
-  "privacyPolicyUrl": "https://github.com/enludus-daily/__REPO__/blob/main/PRIVACY.md",
-  "keywords": "",
-  "promotionalText": "",
-  "description": "",
-  "whatToTest": "",
+  "supportUrl": "https://github.com/enludus-daily/app-20261207-spice-shelf/issues",
+  "privacyPolicyUrl": "https://github.com/enludus-daily/app-20261207-spice-shelf/blob/main/PRIVACY.md",
+  "keywords": "料理,調味料,スパイス,クイズ,パズル,毎日,一日一問,当てる,推理,世界の料理,香辛料,ハーブ,レシピ,台所,脳トレ",
+  "promotionalText": "毎日 0 時に世界のどこかの一皿。棚の 49 の瓶から、使った調味料 5 つを量の多い順に当てよう。緑・黄・灰の色と、光る棚の段が手がかり。6 回で当てたら、その料理の一言が読めます。",
+  "description": "毎日 1 皿、世界の料理が出ます。その料理に使われた調味料 5 つを、量の多い順に、6 回の味見で当てるパズルです。\n\n■ 遊び方\n・台所の棚には 7 段 × 7 つ、49 の瓶（塩・甘・酸・辛・香味・スパイス・うま味）\n・瓶をタップして小皿に並べ、「味見する」\n・緑：入っていて量の順も合う／黄：入っているが順が違う／灰：入っていない\n・灰でも小皿のふちが光れば、その位置の答えは同じ系統（辛いものどうし など）\n・棚の板に「この段から いくつ」。4 回外すと、いちばん多い調味料を教えます\n\n■ 毎日あける理由\n・今日の一皿は全員同じ。0 時に変わる\n・続けた日・何回目で当てたか・見つけた瓶（49）\n・結果は答えの見えない色の格子で送れる\n・当てると、その料理がどこで生まれ、なぜその調味料なのかの一言\n\n■ 料理\n和・中・韓・タイ・ベトナム・インドネシア・インド・中東・イタリア・フランス・スペイン・中南米・アメリカの 78 皿＋むずかしい皿 10。料理はすべて手描きのイラスト（写真は使いません）。\n\n■ 無料で\n今日の一皿、きのうまでの 7 皿の練習、記録、共有。\n\n■ かくし味 Pro（買い切り）\n・過去の皿すべて（毎日 1 皿ずつ増える）と、地方ごとの特集\n・むずかしい皿 10：調味料 7 つを 7 回で\n・系統の得意・苦手（3 回目までに見つけた割合）\n・棚の木を 3 種類から\n\n■ プライバシー\n記録はこの iPhone の中だけ。アカウント・広告・解析・トラッキングはありません。",
+  "whatToTest": "案内 3 ページ →「今日の一皿を味見する」→ 棚の瓶をタップして小皿に 5 つ並べる（もう一度タップで外す・小皿のタップで外す・「消す」）→「味見する」（緑・黄・灰と、ふちの光り・棚の段の光り）→ 4 回外すと、いちばん多い調味料が最初の小皿に固定される → 当てる／6 回で外れると結果（星・答え・料理の一言・共有）。ホームの、きのうまでの 7 皿、皿の一覧（地方で絞る・鍵の付いた皿）、記録、設定 > Pro を見る（購入・復元）、棚の木（Pro）を確かめてください。",
   "en-US": {
-    "name": "",
-    "subtitle": "",
-    "keywords": "",
-    "promotionalText": "",
-    "description": ""
+    "name": "Secret Spice: Daily Dish Quiz",
+    "subtitle": "Guess 5 seasonings in 6 tastes",
+    "keywords": "food,cooking,spice,seasoning,daily puzzle,guess,quiz,recipe,cuisine,herbs,kitchen,chef,word,logic",
+    "promotionalText": "A new dish from around the world every midnight. Pick its 5 seasonings from 49 jars, most used first. Solve it in 6 tastes to read the dish's story.",
+    "description": "One dish a day from somewhere in the world. Name the 5 seasonings it uses, in order of amount, within 6 tastes.\n\nHOW TO PLAY\n- The kitchen shelf holds 49 jars on 7 shelves: salty, sweet, sour, hot, aromatics, spices and umami\n- Tap jars to set them on the little dishes, then Taste\n- Green: in the dish, right order. Yellow: in the dish, wrong order. Gray: not in it\n- A glowing rim means the answer in that spot is the same family (both hot, etc.)\n- Each shelf tells you how many come from it. Miss 4 times and you learn the most-used one\n\nWHY COME BACK\n- Everyone gets the same dish; it changes at midnight\n- Streak, solve-in stats and the 49 jars you've found\n- Share a spoiler-free color grid\n- Solve it to read where the dish comes from and why it uses those seasonings\n\nTHE DISHES\n78 dishes from Japan, China, Korea, Thailand, Vietnam, island Southeast Asia, India, the Middle East, Italy, France, Spain, Latin America and the Americas, plus 10 hard dishes. Every dish is a hand-drawn illustration.\n\nFREE\nToday's dish, the last 7 dishes for practice, stats and sharing.\n\nSECRET SPICE PRO (one-time purchase)\n- Every past dish (one more each day) and regional runs\n- 10 hard dishes: 7 seasonings in 7 tastes\n- Your strong and weak flavor families\n- 3 shelf woods\n\nPRIVACY\nYour records stay on this iPhone. No account, ads, analytics or tracking."
   }
 }
