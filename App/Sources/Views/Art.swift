@@ -2,6 +2,8 @@ import SwiftUI
 
 /// 台所の壁：クリームのタイルと目地（Canvas で 1 枚に描く。押せる範囲を持たない）
 struct TileWall: View, Equatable {
+    nonisolated static func == (a: TileWall, b: TileWall) -> Bool { true }
+
     var body: some View {
         Canvas { ctx, size in
             ctx.fill(Path(CGRect(origin: .zero, size: size)), with: .color(Theme.wall))
@@ -35,6 +37,10 @@ struct JarView: View, Equatable {
     var glowing = false
     /// 判定の印（✓・⇆・✕）を出すか。記録の「見つけた瓶」では、まだの瓶を ✕ にしない
     var badge = true
+
+    nonisolated static func == (a: JarView, b: JarView) -> Bool {
+        a.seasoning == b.seasoning && a.state == b.state && a.selected == b.selected && a.glowing == b.glowing && a.badge == b.badge
+    }
 
     var body: some View {
         GeometryReader { geo in
